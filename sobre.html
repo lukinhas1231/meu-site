@@ -1,0 +1,345 @@
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre | LSilva Desenvolvimento Digital</title>
+    <meta name="description" content="Conheça Lucas Silva, desenvolvedor web e criador de soluções digitais impactantes.">
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <style>
+        .profile-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .skill-bar {
+            transition: width 1s ease-in-out;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -38px;
+            top: 0;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: #3B82F6;
+            border: 3px solid white;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <i data-feather="globe" class="text-primary h-8 w-8"></i>
+                        <span class="ml-2 text-xl font-bold text-gray-900">LSilva</span>
+                    </div>
+                </div>
+                <div class="hidden md:ml-6 md:flex md:items-center md:space-x-8">
+                    <a href="index.html#home" class="text-gray-500 hover:text-primary px-3 py-2 text-sm font-medium">Início</a>
+                    <a href="index.html#services" class="text-gray-500 hover:text-primary px-3 py-2 text-sm font-medium">Serviços</a>
+                    <a href="index.html#portfolio" class="text-gray-500 hover:text-primary px-3 py-2 text-sm font-medium">Portfólio</a>
+                    <a href="sobre.html" class="text-primary px-3 py-2 text-sm font-medium">Sobre</a>
+                    <a href="index.html#contact" class="text-gray-500 hover:text-primary px-3 py-2 text-sm font-medium">Contato</a>
+                </div>
+                <div class="flex items-center">
+                    <a href="https://wa.me/5513996767819" target="_blank" class="bg-primary hover:bg-primary-700 text-white px-4 py-2 rounded-md text-sm font-medium transition-all">
+                        Fale Conosco
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="bg-gradient-to-r from-primary to-secondary text-white py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-6xl font-extrabold mb-6 animate-fade-in">Lucas Silva</h1>
+                <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">Desenvolvedor Web Full Stack & Especialista em Soluções Digitais</p>
+               </div>
+</div>
+</div>
+
+          <div class="text-center">
+    <h3 class="text-2xl font-bold mb-2">Lucas Silva</h3>
+    <p class="text-gray-600 mb-4">Desenvolvedor Full Stack</p>
+    <div class="flex justify-center space-x-4">
+        <!-- Botão para enviar e-mail -->
+        <a href="mailto:lucassilva59735@gmail.com" class="text-gray-500 hover:text-primary transition-all" title="Enviar e-mail">
+            <i data-feather="mail" class="w-6 h-6"></i>
+        </a>
+
+        <!-- Botão para acessar site genérico -->
+        <a href="#" class="text-gray-500 hover:text-primary transition-all" title="Meu site">
+            <i data-feather="globe" class="w-6 h-6"></i>
+        </a>
+
+        <!-- Botão para abrir conversa no WhatsApp -->
+        <a href="https://wa.me/5513996767819" target="_blank" class="text-gray-500 hover:text-primary transition-all" title="WhatsApp">
+            <i data-feather="phone" class="w-6 h-6"></i>
+        </a>
+    </div>
+</div>
+
+
+            <div class="lg:w-2/3">
+                <h2 class="text-3xl font-extrabold mb-6 text-gray-900">Sobre Mim</h2>
+                <p class="text-gray-700 mb-6">Olá! Sou Lucas Silva, um apaixonado por tecnologia e desenvolvimento web com mais de 5 anos de experiência criando soluções digitais impactantes. Minha missão é transformar ideias em realidade através de código limpo, design intuitivo e performance excepcional.</p>
+                
+                <div class="mb-8">
+                    <h3 class="text-xl font-bold mb-4 text-gray-900">Minhas Habilidades</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span class="text-sm font-medium text-gray-700">JavaScript/TypeScript</span>
+                                <span class="text-sm text-gray-500">95%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                <div class="bg-primary h-2.5 rounded-full skill-bar" style="width: 0%" data-width="95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span class="text-sm font-medium text-gray-700">React/Next.js</span>
+                                <span class="text-sm text-gray-500">90%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                <div class="bg-primary h-2.5 rounded-full skill-bar" style="width: 0%" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span class="text-sm font-medium text-gray-700">Node.js</span>
+                                <span class="text-sm text-gray-500">85%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                <div class="bg-primary h-2.5 rounded-full skill-bar" style="width: 0%" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span class="text-sm font-medium text-gray-700">UI/UX Design</span>
+                                <span class="text-sm text-gray-500">80%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                <div class="bg-primary h-2.5 rounded-full skill-bar" style="width: 0%" data-width="80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-4">
+                    <div class="bg-primary bg-opacity-10 text-primary px-4 py-2 rounded-full text-sm font-medium">React.js</div>
+                    <div class="bg-primary bg-opacity-10 text-primary px-4 py-2 rounded-full text-sm font-medium">Next.js</div>
+                    <div class="bg-primary bg-opacity-10 text-primary px-4 py-2 rounded-full text-sm font-medium">Node.js</div>
+                    <div class="bg-primary bg-opacity-10 text-primary px-4 py-2 rounded-full text-sm font-medium">TypeScript</div>
+                    <div class="bg-primary bg-opacity-10 text-primary px-4 py-2 rounded-full text-sm font-medium">Tailwind CSS</div>
+                    <div class="bg-primary bg-opacity-10 text-primary px-4 py-2 rounded-full text-sm font-medium">MongoDB</div>
+                    <div class="bg-primary bg-opacity-10 text-primary px-4 py-2 rounded-full text-sm font-medium">PostgreSQL</div>
+                    <div class="bg-primary bg-opacity-10 text-primary px-4 py-2 rounded-full text-sm font-medium">GraphQL</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="bg-gray-100 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-extrabold text-gray-900">Minha Jornada</h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-600 mx-auto">Os principais marcos da minha carreira profissional</p>
+            </div>
+
+            <div class="relative">
+                <!-- Timeline line -->
+                <div class="absolute left-8 md:left-1/2 h-full w-0.5 bg-primary"></div>
+
+                <!-- Timeline items -->
+                <div class="space-y-8">
+                    <!-- Item 1 -->
+                    <div class="relative pl-16 md:pl-0 md:even:pl-16">
+                        <div class="md:w-1/2 md:even:ml-auto md:even:pl-8">
+                            <div class="bg-white p-6 rounded-lg shadow-md transition-all hover:shadow-lg">
+                                <div class="flex items-center mb-2">
+                                    <span class="bg-primary text-white text-sm font-bold px-3 py-1 rounded-full">2020</span>
+                                </div>
+                                <h3 class="text-xl font-bold mb-2 text-gray-900">Início da Carreira</h3>
+                                <p class="text-gray-700">Comecei minha jornada como desenvolvedor freelancer, criando sites e sistemas para pequenos negócios enquanto estudava desenvolvimento web.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="relative pl-16 md:pl-0 md:even:pl-16">
+                        <div class="md:w-1/2 md:even:ml-auto md:even:pl-8">
+                            <div class="bg-white p-6 rounded-lg shadow-md transition-all hover:shadow-lg">
+                                <div class="flex items-center mb-2">
+                                    <span class="bg-primary text-white text-sm font-bold px-3 py-1 rounded-full">2021</span>
+                                </div>
+                                <h3 class="text-xl font-bold mb-2 text-gray-900">Primeiro Cliente Corporativo</h3>
+                                <p class="text-gray-700">Desenvolvi um sistema de gestão para uma empresa de logística, marcando meu primeiro projeto de grande escala.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="relative pl-16 md:pl-0 md:even:pl-16">
+                        <div class="md:w-1/2 md:even:ml-auto md:even:pl-8">
+                            <div class="bg-white p-6 rounded-lg shadow-md transition-all hover:shadow-lg">
+                                <div class="flex items-center mb-2">
+                                    <span class="bg-primary text-white text-sm font-bold px-3 py-1 rounded-full">2022</span>
+                                </div>
+                                <h3 class="text-xl font-bold mb-2 text-gray-900">Especialização em React</h3>
+                                <p class="text-gray-700">Me especializei em desenvolvimento com React.js e Next.js, criando aplicações mais complexas e performáticas.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="relative pl-16 md:pl-0 md:even:pl-16">
+                        <div class="md:w-1/2 md:even:ml-auto md:even:pl-8">
+                            <div class="bg-white p-6 rounded-lg shadow-md transition-all hover:shadow-lg">
+                                <div class="flex items-center mb-2">
+                                    <span class="bg-primary text-white text-sm font-bold px-3 py-1 rounded-full">2023</span>
+                                </div>
+                                <h3 class="text-xl font-bold mb-2 text-gray-900">Fundação da LSilva</h3>
+                                <p class="text-gray-700">Fundei minha própria empresa de desenvolvimento web, focada em criar soluções digitais personalizadas para negócios de todos os tamanhos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-extrabold text-gray-900">Minha Filosofia de Trabalho</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-lg shadow-md text-center transform transition-all hover:scale-105">
+                <div class="bg-primary bg-opacity-10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 mx-auto">
+                    <i data-feather="code" class="text-primary w-8 h-8"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-gray-900">Código Limpo</h3>
+                <p class="text-gray-600">Priorizo a escrita de código organizado, bem documentado e de fácil manutenção, seguindo as melhores práticas do mercado.</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-lg shadow-md text-center transform transition-all hover:scale-105">
+                <div class="bg-primary bg-opacity-10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 mx-auto">
+                    <i data-feather="user" class="text-primary w-8 h-8"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-gray-900">Experiência do Usuário</h3>
+                <p class="text-gray-600">Crio interfaces intuitivas e acessíveis que proporcionam experiências memoráveis aos usuários finais.</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-lg shadow-md text-center transform transition-all hover:scale-105">
+                <div class="bg-primary bg-opacity-10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 mx-auto">
+                    <i data-feather="trending-up" class="text-primary w-8 h-8"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-gray-900">Performance</h3>
+                <p class="text-gray-600">Otimizo cada aspecto técnico para garantir que as aplicações sejam rápidas, escaláveis e eficientes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-primary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-extrabold mb-6">Pronto para transformar sua ideia em realidade?</h2>
+            <p class="text-xl mb-8 max-w-3xl mx-auto">Vamos trabalhar juntos para criar algo extraordinário!</p>
+            <a href="index.html#contact" class="bg-white text-primary px-8 py-3 rounded-md text-lg font-semibold hover:bg-gray-100 transition-all inline-block">
+                Entre em Contato
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-lg font-bold mb-4">LSilva</h3>
+                    <p class="text-gray-400">Transformando ideias em realidade digital desde 2020. Soluções completas em desenvolvimento web.</p>
+                </div>
+                <div>
+                    <h4 class="text-sm font-semibold uppercase tracking-wider mb-4">Links Rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html#home" class="text-gray-400 hover:text-white transition-all">Início</a></li>
+                        <li><a href="index.html#services" class="text-gray-400 hover:text-white transition-all">Serviços</a></li>
+                        <li><a href="index.html#portfolio" class="text-gray-400 hover:text-white transition-all">Portfólio</a></li>
+                        <li><a href="sobre.html" class="text-white font-medium">Sobre</a></li>
+                        <li><a href="index.html#contact" class="text-gray-400 hover:text-white transition-all">Contato</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-sm font-semibold uppercase tracking-wider mb-4">Legal</h4>
+                    <ul class="space-y-2">
+                        <li><a href="termos-de-servico.html" class="text-gray-400 hover:text-white transition-all">Termos de Serviço</a></li>
+                        <li><a href="politica-privacidade.html" class="text-gray-400 hover:text-white transition-all">Política de Privacidade</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-sm font-semibold uppercase tracking-wider mb-4">Contato</h4>
+                    <p class="text-gray-400 mb-2">lucassilva59735@gmail.com.br</p>
+                    <p class="text-gray-400">(13) 99676-7819</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p class="text-gray-400 text-sm">© 2025 LSilva Tech. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+        
+        // Animate skill bars on scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const skillBars = document.querySelectorAll('.skill-bar');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const width = entry.target.getAttribute('data-width');
+                        entry.target.style.width = width;
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.5 });
+            
+            skillBars.forEach(bar => {
+                observer.observe(bar);
+            });
+
+            // Timeline animation
+            const timelineItems = document.querySelectorAll('.relative.pl-16');
+            
+            timelineItems.forEach((item, index) => {
+                item.style.opacity = '0';
+                item.style.transform = 'translateX(20px)';
+                item.style.transition = `opacity 0.5s ease ${index * 0.2}s, transform 0.5s ease ${index * 0.2}s`;
+                
+                const itemObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.style.opacity = '1';
+                            entry.target.style.transform = 'translateX(0)';
+                        }
+                    });
+                }, { threshold: 0.1 });
+                
+                itemObserver.observe(item);
+            });
+        });
+    </script>
+</body>
+</html>
